@@ -1,0 +1,1302 @@
+[
+  {
+    "question": "Who built the ark?",
+    "options": [
+      "Moses",
+      "Noah",
+      "David",
+      "Abraham"
+    ],
+    "answer": "Noah"
+  },
+  {
+    "question": "What is the first book of the Bible?",
+    "options": [
+      "Exodus",
+      "Leviticus",
+      "Genesis",
+      "Numbers"
+    ],
+    "answer": "Genesis"
+  },
+  {
+    "question": "Who was thrown into the lion's den?",
+    "options": [
+      "Daniel",
+      "Joseph",
+      "Samuel",
+      "Elijah"
+    ],
+    "answer": "Daniel"
+  },
+  {
+    "question": "Who was the first king of Israel?",
+    "options": [
+      "Saul",
+      "David",
+      "Solomon",
+      "Samuel"
+    ],
+    "answer": "Saul"
+  },
+  {
+    "question": "Which mountain did Moses receive the Ten Commandments?",
+    "options": [
+      "Mount Sinai",
+      "Mount Zion",
+      "Mount Nebo",
+      "Mount Moriah"
+    ],
+    "answer": "Mount Sinai"
+  },
+  {
+    "question": "Who betrayed Jesus?",
+    "options": [
+      "Peter",
+      "Judas",
+      "John",
+      "Thomas"
+    ],
+    "answer": "Judas"
+  },
+  {
+    "question": "What was the name of the prophet that was swallowed by a whale?",
+    "options": [
+      "Jonah",
+      "Ezekiel",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "answer": "Jonah"
+  },
+  {
+    "question": "Who was the brother of Paul?",
+    "options": [
+      "Barnabas",
+      "Silas",
+      "Timothy",
+      "None"
+    ],
+    "answer": "None"
+  },
+  {
+    "question": "What was the name of Adam's wife?",
+    "options": [
+      "Eve",
+      "Sarah",
+      "Hagar",
+      "Rebekah"
+    ],
+    "answer": "Eve"
+  },
+  {
+    "question": "Who led the Israelites into the Promised Land?",
+    "options": [
+      "Moses",
+      "Joshua",
+      "Caleb",
+      "Eleazar"
+    ],
+    "answer": "Joshua"
+  },
+  {
+    "question": "What was the name of the angel that appeared to Mary?",
+    "options": [
+      "Gabriel",
+      "Michael",
+      "Raphael",
+      "Uriel"
+    ],
+    "answer": "Gabriel"
+  },
+  {
+    "question": "Who wrote the book of Psalms?",
+    "options": [
+      "David",
+      "Solomon",
+      "Moses",
+      "Various authors"
+    ],
+    "answer": "Various authors"
+  },
+  {
+    "question": "What city was the birthplace of Jesus?",
+    "options": [
+      "Nazareth",
+      "Bethlehem",
+      "Jerusalem",
+      "Galilee"
+    ],
+    "answer": "Bethlehem"
+  },
+  {
+    "question": "Who was the judge that defeated the Midianites?",
+    "options": [
+      "Gideon",
+      "Samson",
+      "Jephthah",
+      "Ehud"
+    ],
+    "answer": "Gideon"
+  },
+  {
+    "question": "What was the name of the river where Jesus was baptized?",
+    "options": [
+      "Jordan",
+      "Nile",
+      "Tigris",
+      "Euphrates"
+    ],
+    "answer": "Jordan"
+  },
+  {
+    "question": "Who was the Old Testament prophet that was taken up to heaven in a whirlwind?",
+    "options": [
+      "Elijah",
+      "Elisha",
+      "Ezekiel",
+      "Daniel"
+    ],
+    "answer": "Elijah"
+  },
+  {
+    "question": "What was the name of the city that was destroyed by fire and brimstone?",
+    "options": [
+      "Sodom",
+      "Gomorrah",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "answer": "Both A and B"
+  },
+  {
+    "question": "Who was the apostle that doubted Jesus' resurrection?",
+    "options": [
+      "Thomas",
+      "Peter",
+      "John",
+      "Luke"
+    ],
+    "answer": "Thomas"
+  },
+  {
+    "question": "Who was the biblical figure that sold his birthright for a bowl of stew?",
+    "options": [
+      "Esau",
+      "Jacob",
+      "Isaac",
+      "Abraham"
+    ],
+    "answer": "Esau"
+  },
+  {
+    "question": "What was the name of the mountain where Jesus gave the Sermon on the Mount?",
+    "options": [
+      "Mount Sinai",
+      "Mount Zion",
+      "Mount of Olives",
+      "Unknown"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "question": "Who was the king of Babylon who conquered Jerusalem?",
+    "options": [
+      "Nebuchadnezzar",
+      "Sennacherib",
+      "Tiglath-Pileser",
+      "Ashurbanipal"
+    ],
+    "answer": "Nebuchadnezzar"
+  },
+  {
+    "question": "What was the name of the biblical figure who survived a famine in Egypt?",
+    "options": [
+      "Joseph",
+      "Moses",
+      "Aaron",
+      "Joshua"
+    ],
+    "answer": "Joseph"
+  },
+  {
+    "question": "Who was the apostle who denied Jesus three times?",
+    "options": [
+      "Peter",
+      "John",
+      "Judas",
+      "Thomas"
+    ],
+    "answer": "Peter"
+  },
+  {
+    "question": "What was the name of the city where Jesus healed the blind man?",
+    "options": [
+      "Jericho",
+      "Bethsaida",
+      "Capernaum",
+      "Jerusalem"
+    ],
+    "answer": "Jericho"
+  },
+  {
+    "question": "Who was the prophet who was instructed to marry a prostitute?",
+    "options": [
+      "Hosea",
+      "Isaiah",
+      "Jeremiah",
+      "Ezekiel"
+    ],
+    "answer": "Hosea"
+  },
+  {
+    "question": "What was the name of the biblical figure who built the Temple in Jerusalem?",
+    "options": [
+      "Solomon",
+      "David",
+      "Hezekiah",
+      "Josiah"
+    ],
+    "answer": "Solomon"
+  },
+  {
+    "question": "Who was the apostle who wrote the Book of Revelation?",
+    "options": [
+      "John",
+      "Paul",
+      "Peter",
+      "Jude"
+    ],
+    "answer": "John"
+  },
+  {
+    "question": "What was the name of the city where Paul was converted?",
+    "options": [
+      "Damascus",
+      "Jerusalem",
+      "Antioch",
+      "Corinth"
+    ],
+    "answer": "Damascus"
+  },
+  {
+    "question": "Who was the biblical figure who was swallowed by a whale and then preached to Nineveh?",
+    "options": [
+      "Jonah",
+      "Elijah",
+      "Elisha",
+      "Isaiah"
+    ],
+    "answer": "Jonah"
+  },
+  {
+    "question": "What was the name of the mountain where Moses died?",
+    "options": [
+      "Mount Nebo",
+      "Mount Sinai",
+      "Mount Zion",
+      "Mount Moriah"
+    ],
+    "answer": "Mount Nebo"
+  },
+  {
+    "question": "Who was the king of Israel who was known for his wisdom?",
+    "options": [
+      "Solomon",
+      "David",
+      "Saul",
+      "Hezekiah"
+    ],
+    "answer": "Solomon"
+  },
+  {
+    "question": "What was the name of the biblical figure who was a cupbearer to the king of Persia?",
+    "options": [
+      "Nehemiah",
+      "Ezra",
+      "Mordecai",
+      "Daniel"
+    ],
+    "answer": "Nehemiah"
+  },
+  {
+    "question": "Who was the apostle who was martyred in Rome?",
+    "options": [
+      "Peter",
+      "Paul",
+      "John",
+      "None"
+    ],
+    "answer": "Peter"
+  },
+  {
+    "question": "Who was the biblical figure that was sold into slavery by his brothers?",
+    "options": [
+      "Joseph",
+      "Moses",
+      "David",
+      "Solomon"
+    ],
+    "answer": "Joseph"
+  },
+  {
+    "question": "What was the name of the city that was the capital of the northern kingdom of Israel?",
+    "options": [
+      "Samaria",
+      "Jerusalem",
+      "Jezreel",
+      "Megiddo"
+    ],
+    "answer": "Samaria"
+  },
+  {
+    "question": "Who was the prophet that prophesied the birth of Jesus?",
+    "options": [
+      "Isaiah",
+      "Micah",
+      "Malachi",
+      "Both A and B"
+    ],
+    "answer": "Both A and B"
+  },
+  {
+    "question": "What was the name of the biblical figure who was a judge and defeated the Philistines?",
+    "options": [
+      "Samson",
+      "Gideon",
+      "Jephthah",
+      "Ehud"
+    ],
+    "answer": "Samson"
+  },
+  {
+    "question": "Who was the apostle who wrote the letters of 1 and 2 Peter?",
+    "options": [
+      "Peter",
+      "Paul",
+      "John",
+      "Jude"
+    ],
+    "answer": "Peter"
+  },
+  {
+    "question": "What was the name of the city where Jesus performed the miracle of feeding the 5,000?",
+    "options": [
+      "Bethsaida",
+      "Capernaum",
+      "Galilee",
+      "Unknown"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "question": "Who was the biblical figure who was the first high priest of Israel?",
+    "options": [
+      "Aaron",
+      "Moses",
+      "Eleazar",
+      "Phinehas"
+    ],
+    "answer": "Aaron"
+  },
+  {
+    "question": "What was the name of the mountain where Jesus was crucified?",
+    "options": [
+      "Golgotha",
+      "Mount Zion",
+      "Mount of Olives",
+      "Mount Moriah"
+    ],
+    "answer": "Golgotha"
+  },
+  {
+    "question": "Who was the king of Judah who was known for his reforms?",
+    "options": [
+      "Hezekiah",
+      "Josiah",
+      "Manasseh",
+      "Both A and B"
+    ],
+    "answer": "Both A and B"
+  },
+  {
+    "question": "What was the name of the biblical figure who was a prophetess and judge?",
+    "options": [
+      "Deborah",
+      "Huldah",
+      "Miriam",
+      "Abigail"
+    ],
+    "answer": "Deborah"
+  },
+  {
+    "question": "Who was the biblical figure that was a skilled craftsman and filled with the Spirit of God?",
+    "options": [
+      "Bezalel",
+      "Oholiab",
+      "Hiram",
+      "None"
+    ],
+    "answer": "Bezalel"
+  },
+  {
+    "question": "What was the name of the city that was the hometown of Jesus?",
+    "options": [
+      "Nazareth",
+      "Bethlehem",
+      "Capernaum",
+      "Galilee"
+    ],
+    "answer": "Nazareth"
+  },
+  {
+    "question": "Who was the apostle that was a tax collector before becoming a disciple?",
+    "options": [
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "answer": "Matthew"
+  },
+  {
+    "question": "What was the name of the biblical figure who was the father of King David?",
+    "options": [
+      "Jesse",
+      "Saul",
+      "Solomon",
+      "None"
+    ],
+    "answer": "Jesse"
+  },
+  {
+    "question": "Who was the prophet that prophesied the dry bones coming to life?",
+    "options": [
+      "Ezekiel",
+      "Isaiah",
+      "Jeremiah",
+      "Daniel"
+    ],
+    "answer": "Ezekiel"
+  },
+  {
+    "question": "What was the name of the city that was the center of worship for the Jews?",
+    "options": [
+      "Jerusalem",
+      "Samaria",
+      "Galilee",
+      "Judea"
+    ],
+    "answer": "Jerusalem"
+  },
+  {
+    "question": "Who was the biblical figure that was known for his patience and endurance?",
+    "options": [
+      "Job",
+      "Joseph",
+      "Moses",
+      "David"
+    ],
+    "answer": "Job"
+  },
+  {
+    "question": "What was the name of the mountain where Jesus often prayed?",
+    "options": [
+      "Mount of Olives",
+      "Mount Zion",
+      "Mount Moriah",
+      "Mount Sinai"
+    ],
+    "answer": "Mount of Olives"
+  },
+  {
+    "question": "Who was the apostle that wrote the Book of Hebrews?",
+    "options": [
+      "Paul",
+      "Peter",
+      "John",
+      "Unknown"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "question": "What was the name of the biblical figure who was the mother of Jesus?",
+    "options": [
+      "Mary",
+      "Martha",
+      "Mary Magdalene",
+      "None"
+    ],
+    "answer": "Mary"
+  },
+  {
+    "question": "Who was the disciple known as 'the beloved disciple'?",
+    "options": [
+      "Peter",
+      "John",
+      "James",
+      "Andrew"
+    ],
+    "answer": "John"
+  },
+  {
+    "question": "What was the name of the river where Naaman was told to wash to be healed of leprosy?",
+    "options": [
+      "Jordan",
+      "Nile",
+      "Euphrates",
+      "Tigris"
+    ],
+    "answer": "Jordan"
+  },
+  {
+    "question": "Who was the first martyr of the Christian church?",
+    "options": [
+      "Stephen",
+      "Paul",
+      "Peter",
+      "James"
+    ],
+    "answer": "Stephen"
+  },
+  {
+    "question": "What was the name of the man who helped Jesus carry the cross?",
+    "options": [
+      "Simon of Cyrene",
+      "Joseph of Arimathea",
+      "Nicodemus",
+      "Lazarus"
+    ],
+    "answer": "Simon of Cyrene"
+  },
+  {
+    "question": "Who was the high priest who condemned Jesus?",
+    "options": [
+      "Annas",
+      "Caiaphas",
+      "Pilate",
+      "Herod"
+    ],
+    "answer": "Caiaphas"
+  },
+  {
+    "question": "What was the name of the woman who anointed Jesus' feet with perfume?",
+    "options": [
+      "Mary Magdalene",
+      "Mary of Bethany",
+      "The sinful woman",
+      "All of the above"
+    ],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Who was the Roman governor who sentenced Jesus to death?",
+    "options": [
+      "Herod",
+      "Pilate",
+      "Felix",
+      "Festus"
+    ],
+    "answer": "Pilate"
+  },
+  {
+    "question": "What was the name of the man who was raised from the dead after four days?",
+    "options": [
+      "Lazarus",
+      "Jairus' daughter",
+      "The widow's son",
+      "Dorcas"
+    ],
+    "answer": "Lazarus"
+  },
+  {
+    "question": "Who was the prophet who confronted King Ahab and Queen Jezebel?",
+    "options": [
+      "Elijah",
+      "Elisha",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "answer": "Elijah"
+  },
+  {
+    "question": "What was the name of the disciple who replaced Judas Iscariot?",
+    "options": [
+      "Matthias",
+      "Barnabas",
+      "Silas",
+      "Stephen"
+    ],
+    "answer": "Matthias"
+  },
+  {
+    "question": "Who was the woman who became queen and saved the Jews from destruction?",
+    "options": [
+      "Esther",
+      "Ruth",
+      "Deborah",
+      "Hannah"
+    ],
+    "answer": "Esther"
+  },
+  {
+    "question": "What was the name of the Philistine giant defeated by David?",
+    "options": [
+      "Goliath",
+      "Og",
+      "Sihon",
+      "Nimrod"
+    ],
+    "answer": "Goliath"
+  },
+  {
+    "question": "Who was the prophet who anointed David as king?",
+    "options": [
+      "Samuel",
+      "Nathan",
+      "Gad",
+      "Elijah"
+    ],
+    "answer": "Samuel"
+  },
+  {
+    "question": "What was the name of the place where Jesus was transfigured?",
+    "options": [
+      "Mount Tabor",
+      "Mount Hermon",
+      "Mount of Olives",
+      "Unspecified"
+    ],
+    "answer": "Unspecified"
+  },
+  {
+    "question": "Who was the first person to see the risen Jesus?",
+    "options": [
+      "Mary Magdalene",
+      "Peter",
+      "John",
+      "The women at the tomb"
+    ],
+    "answer": "Mary Magdalene"
+  },
+  {
+    "question": "What was the name of the man who was Saul before his conversion?",
+    "options": [
+      "Paul",
+      "Silas",
+      "Barnabas",
+      "Stephen"
+    ],
+    "answer": "Paul"
+  },
+  {
+    "question": "Who was the disciple who was a twin?",
+    "options": [
+      "Thomas",
+      "Philip",
+      "Bartholomew",
+      "James"
+    ],
+    "answer": "Thomas"
+  },
+  {
+    "question": "What was the name of the woman who was turned into a pillar of salt?",
+    "options": [
+      "Lot's wife",
+      "Sarah",
+      "Rebekah",
+      "Rachel"
+    ],
+    "answer": "Lot's wife"
+  },
+  {
+    "question": "Who was the prophet who married Gomer?",
+    "options": [
+      "Hosea",
+      "Amos",
+      "Micah",
+      "Jonah"
+    ],
+    "answer": "Hosea"
+  },
+  {
+    "question": "What was the name of the judge who killed 600 Philistines with an ox goad?",
+    "options": [
+      "Shamgar",
+      "Ehud",
+      "Othniel",
+      "Gideon"
+    ],
+    "answer": "Shamgar"
+  },
+  {
+    "question": "Who was the king who had a dream interpreted by Daniel?",
+    "options": [
+      "Nebuchadnezzar",
+      "Belshazzar",
+      "Darius",
+      "Cyrus"
+    ],
+    "answer": "Nebuchadnezzar"
+  },
+  {
+    "question": "What was the name of the prophet who was stoned to death?",
+    "options": [
+      "Zechariah",
+      "Uriah",
+      "Jeremiah",
+      "Isaiah"
+    ],
+    "answer": "Zechariah"
+  },
+  {
+    "question": "Who was the disciple who was a zealot?",
+    "options": [
+      "Simon",
+      "Judas",
+      "Matthew",
+      "Thaddaeus"
+    ],
+    "answer": "Simon"
+  },
+  {
+    "question": "What was the name of the man who built an ark to save his family?",
+    "options": [
+      "Noah",
+      "Moses",
+      "Abraham",
+      "Job"
+    ],
+    "answer": "Noah"
+  },
+  {
+    "question": "Who was the prophet who saw a valley of dry bones?",
+    "options": [
+      "Ezekiel",
+      "Daniel",
+      "Jeremiah",
+      "Isaiah"
+    ],
+    "answer": "Ezekiel"
+  },
+  {
+    "question": "What was the name of the queen who visited Solomon?",
+    "options": [
+      "Queen of Sheba",
+      "Queen Vashti",
+      "Queen Esther",
+      "Queen Jezebel"
+    ],
+    "answer": "Queen of Sheba"
+  },
+  {
+    "question": "Who was the disciple who was a fisherman?",
+    "options": [
+      "Peter",
+      "Andrew",
+      "James",
+      "All of the above"
+    ],
+    "answer": "All of the above"
+  },
+  {
+    "question": "What was the name of the man who was Saul's son and David's best friend?",
+    "options": [
+      "Jonathan",
+      "Absalom",
+      "Amnon",
+      "Solomon"
+    ],
+    "answer": "Jonathan"
+  },
+  {
+    "question": "Who was the prophet who was fed by ravens?",
+    "options": [
+      "Elijah",
+      "Elisha",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "answer": "Elijah"
+  },
+  {
+    "question": "What was the name of the man who was the first murderer in the Bible?",
+    "options": [
+      "Cain",
+      "Abel",
+      "Lamech",
+      "Seth"
+    ],
+    "answer": "Cain"
+  },
+  {
+    "question": "Who was the woman who tricked her father-in-law into having children?",
+    "options": [
+      "Tamar",
+      "Rahab",
+      "Ruth",
+      "Bathsheba"
+    ],
+    "answer": "Tamar"
+  },
+  {
+    "question": "What was the name of the man who was the father of John the Baptist?",
+    "options": [
+      "Zechariah",
+      "Simeon",
+      "Joseph",
+      "Eli"
+    ],
+    "answer": "Zechariah"
+  },
+  {
+    "question": "Who was the prophet who was taken to heaven in a chariot of fire?",
+    "options": [
+      "Elijah",
+      "Elisha",
+      "Enoch",
+      "Moses"
+    ],
+    "answer": "Elijah"
+  },
+  {
+    "question": "What was the name of the man who was the first high priest?",
+    "options": [
+      "Aaron",
+      "Moses",
+      "Eleazar",
+      "Phinehas"
+    ],
+    "answer": "Aaron"
+  },
+  {
+    "question": "Who was the woman who was the mother of Samuel?",
+    "options": [
+      "Hannah",
+      "Elizabeth",
+      "Sarah",
+      "Rebekah"
+    ],
+    "answer": "Hannah"
+  },
+  {
+    "question": "What was the name of the man who was the first Gentile convert?",
+    "options": [
+      "Cornelius",
+      "Lydia",
+      "The Ethiopian eunuch",
+      "The Philippian jailer"
+    ],
+    "answer": "Cornelius"
+  },
+  {
+    "question": "Who was the prophet who was called the 'weeping prophet'?",
+    "options": [
+      "Jeremiah",
+      "Isaiah",
+      "Ezekiel",
+      "Daniel"
+    ],
+    "answer": "Jeremiah"
+  },
+  {
+    "question": "What was the name of the man who was the father of Isaac?",
+    "options": [
+      "Abraham",
+      "Terah",
+      "Nahor",
+      "Lot"
+    ],
+    "answer": "Abraham"
+  },
+  {
+    "question": "Who was the woman who was the sister of Lazarus?",
+    "options": [
+      "Mary",
+      "Martha",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "answer": "Both A and B"
+  },
+  {
+    "question": "What was the name of the man who was the king of Salem and priest of God Most High?",
+    "options": [
+      "Melchizedek",
+      "Adonizedek",
+      "Abimelech",
+      "Jebus"
+    ],
+    "answer": "Melchizedek"
+  },
+  {
+    "question": "Who was the prophet who was thrown into a cistern?",
+    "options": [
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel",
+      "Isaiah"
+    ],
+    "answer": "Jeremiah"
+  },
+  {
+    "question": "What was the name of the man who was the father of the 12 tribes of Israel?",
+    "options": [
+      "Jacob",
+      "Isaac",
+      "Abraham",
+      "Joseph"
+    ],
+    "answer": "Jacob"
+  },
+  {
+    "question": "Who was the woman who was the mother of Jesus?",
+    "options": [
+      "Mary",
+      "Elizabeth",
+      "Anna",
+      "Salome"
+    ],
+    "answer": "Mary"
+  },
+  {
+    "question": "What was the name of the man who was the first martyr of the Christian church?",
+    "options": [
+      "Stephen",
+      "James",
+      "Peter",
+      "Paul"
+    ],
+    "answer": "Stephen"
+  },
+  {
+    "question": "Who was the prophet who was called the 'son of man'?",
+    "options": [
+      "Ezekiel",
+      "Daniel",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "answer": "Ezekiel"
+  },
+  {
+    "question": "What was the name of the man who was the first king of the northern kingdom of Israel?",
+    "options": [
+      "Jeroboam",
+      "Rehoboam",
+      "Ahab",
+      "Omri"
+    ],
+    "answer": "Jeroboam"
+  },
+  {
+    "question": "Who was the woman who was the wife of Boaz?",
+    "options": [
+      "Ruth",
+      "Naomi",
+      "Orpah",
+      "Esther"
+    ],
+    "answer": "Ruth"
+  },
+  {
+    "question": "What was the name of the man who was the first Gentile to receive the Holy Spirit?",
+    "options": [
+      "Cornelius",
+      "Lydia",
+      "The Ethiopian eunuch",
+      "The Philippian jailer"
+    ],
+    "answer": "Cornelius"
+  },
+  {
+    "question": "Who was the prophet who was called the 'father of the faithful'?",
+    "options": [
+      "Abraham",
+      "Moses",
+      "David",
+      "Elijah"
+    ],
+    "answer": "Abraham"
+  },
+  {
+    "question": "What was the name of the man who was the first high priest of Israel?",
+    "options": [
+      "Aaron",
+      "Moses",
+      "Eleazar",
+      "Phinehas"
+    ],
+    "answer": "Aaron"
+  },
+  {
+    "question": "Who was the woman who was the mother of John the Baptist?",
+    "options": [
+      "Elizabeth",
+      "Mary",
+      "Anna",
+      "Salome"
+    ],
+    "answer": "Elizabeth"
+  },
+  {
+    "question": "What was the name of the man who was the first king of Judah?",
+    "options": [
+      "Rehoboam",
+      "Jeroboam",
+      "Saul",
+      "David"
+    ],
+    "answer": "Rehoboam"
+  },
+  {
+    "question": "Who was the prophet who was called the 'messenger of the covenant'?",
+    "options": [
+      "Malachi",
+      "Isaiah",
+      "Jeremiah",
+      "Ezekiel"
+    ],
+    "answer": "Malachi"
+  },
+  {
+    "question": "What was the name of the man who was the father of the 12 tribes of Israel?",
+    "options": [
+      "Jacob",
+      "Isaac",
+      "Abraham",
+      "Joseph"
+    ],
+    "answer": "Jacob"
+  },
+  {
+    "question": "Who was the woman who was the mother of Jesus?",
+    "options": [
+      "Mary",
+      "Elizabeth",
+      "Anna",
+      "Salome"
+    ],
+    "answer": "Mary"
+  },
+  {
+    "question": "What was the name of the man who was the first martyr of the Christian church?",
+    "options": [
+      "Stephen",
+      "James",
+      "Peter",
+      "Paul"
+    ],
+    "answer": "Stephen"
+  },
+  {
+    "question": "Who was the prophet who was called the 'son of man'?",
+    "options": [
+      "Ezekiel",
+      "Daniel",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "answer": "Ezekiel"
+  },
+  {
+    "question": "What was the name of the man who was the first king of the northern kingdom of Israel?",
+    "options": [
+      "Jeroboam",
+      "Rehoboam",
+      "Ahab",
+      "Omri"
+    ],
+    "answer": "Jeroboam"
+  },
+  {
+    "question": "Who was the woman who was the wife of Boaz?",
+    "options": [
+      "Ruth",
+      "Naomi",
+      "Orpah",
+      "Esther"
+    ],
+    "answer": "Ruth"
+  },
+  {
+    "question": "What was the name of the man who was the first Gentile to receive the Holy Spirit?",
+    "options": [
+      "Cornelius",
+      "Lydia",
+      "The Ethiopian eunuch",
+      "The Philippian jailer"
+    ],
+    "answer": "Cornelius"
+  },
+  {
+    "question": "Who was the prophet who was called the 'father of the faithful'?",
+    "options": [
+      "Abraham",
+      "Moses",
+      "David",
+      "Elijah"
+    ],
+    "answer": "Abraham"
+  },
+  {
+    "question": "What was the name of the man who was the first high priest of Israel?",
+    "options": [
+      "Aaron",
+      "Moses",
+      "Eleazar",
+      "Phinehas"
+    ],
+    "answer": "Aaron"
+  },
+  {
+    "question": "Who was the woman who was the mother of John the Baptist?",
+    "options": [
+      "Elizabeth",
+      "Mary",
+      "Anna",
+      "Salome"
+    ],
+    "answer": "Elizabeth"
+  },
+  {
+    "question": "What was the name of the man who was the first king of Judah?",
+    "options": [
+      "Rehoboam",
+      "Jeroboam",
+      "Saul",
+      "David"
+    ],
+    "answer": "Rehoboam"
+  },
+  {
+    "question": "Who was the prophet who was called the 'messenger of the covenant'?",
+    "options": [
+      "Malachi",
+      "Isaiah",
+      "Jeremiah",
+      "Ezekiel"
+    ],
+    "answer": "Malachi"
+  },
+  {
+    "question": "What was the name of the man who was the father of the 12 tribes of Israel?",
+    "options": [
+      "Jacob",
+      "Isaac",
+      "Abraham",
+      "Joseph"
+    ],
+    "answer": "Jacob"
+  },
+  {
+    "question": "Who was the woman who was the mother of Jesus?",
+    "options": [
+      "Mary",
+      "Elizabeth",
+      "Anna",
+      "Salome"
+    ],
+    "answer": "Mary"
+  },
+  {
+    "question": "What was the name of the man who was the first martyr of the Christian church?",
+    "options": [
+      "Stephen",
+      "James",
+      "Peter",
+      "Paul"
+    ],
+    "answer": "Stephen"
+  },
+  {
+    "question": "Who was the prophet who was called the 'son of man'?",
+    "options": [
+      "Ezekiel",
+      "Daniel",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "answer": "Ezekiel"
+  },
+  {
+    "question": "What was the name of the man who was the first king of the northern kingdom of Israel?",
+    "options": [
+      "Jeroboam",
+      "Rehoboam",
+      "Ahab",
+      "Omri"
+    ],
+    "answer": "Jeroboam"
+  },
+  {
+    "question": "Who was the woman who was the wife of Boaz?",
+    "options": [
+      "Ruth",
+      "Naomi",
+      "Orpah",
+      "Esther"
+    ],
+    "answer": "Ruth"
+  },
+  {
+    "question": "What was the name of the man who was the first Gentile to receive the Holy Spirit?",
+    "options": [
+      "Cornelius",
+      "Lydia",
+      "The Ethiopian eunuch",
+      "The Philippian jailer"
+    ],
+    "answer": "Cornelius"
+  },
+  {
+    "question": "Who was the prophet who was called the 'father of the faithful'?",
+    "options": [
+      "Abraham",
+      "Moses",
+      "David",
+      "Elijah"
+    ],
+    "answer": "Abraham"
+  },
+  {
+    "question": "What was the name of the man who was the first high priest of Israel?",
+    "options": [
+      "Aaron",
+      "Moses",
+      "Eleazar",
+      "Phinehas"
+    ],
+    "answer": "Aaron"
+  },
+  {
+    "question": "Who was the woman who was the mother of John the Baptist?",
+    "options": [
+      "Elizabeth",
+      "Mary",
+      "Anna",
+      "Salome"
+    ],
+    "answer": "Elizabeth"
+  },
+  {
+    "question": "What was the name of the man who was the first king of Judah?",
+    "options": [
+      "Rehoboam",
+      "Jeroboam",
+      "Saul",
+      "David"
+    ],
+    "answer": "Rehoboam"
+  },
+  {
+    "question": "Who was the prophet who was called the 'messenger of the covenant'?",
+    "options": [
+      "Malachi",
+      "Isaiah",
+      "Jeremiah",
+      "Ezekiel"
+    ],
+    "answer": "Malachi"
+  }
+]

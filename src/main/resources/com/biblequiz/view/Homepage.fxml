@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.shape.Rectangle?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.biblequiz.logicController.HomepageController"
+           fx:id="homeRoot"
+           maxWidth="1280"
+           maxHeight="700"
+           style="-fx-background-color: linear-gradient(to bottom, #36454f, #2e383e);">
+
+
+    <VBox fx:id="backgroundPane"
+            spacing="20">
+
+        <!-- Header Section -->
+        <HBox alignment="TOP_CENTER" spacing="50">
+            <padding>
+                <Insets left="20" right="20" bottom="30" top="20"/>
+            </padding>
+            <!-- Top Bar -->
+            <AnchorPane fx:id="topBarPlaceholder" prefHeight="60"/>
+
+            <!-- Banner -->
+            <ImageView fx:id="bibleBanner" fitHeight="100" fitWidth="100" >
+                <effect>
+                    <DropShadow radius="12" color="black"/>
+                </effect>
+            </ImageView>
+        </HBox>
+
+        <!-- Main Section -->
+        <HBox HBox.hgrow="ALWAYS"
+              spacing="10"
+              alignment="CENTER">
+
+            <padding>
+                <Insets left="20" right="20" bottom="20" top="20"/>
+            </padding>
+
+            <VBox   alignment="CENTER_LEFT"
+                    maxWidth="420"
+                    prefHeight="455"
+                    maxHeight="455"
+                    spacing="5"
+                    style="-fx-background-color: rgba(255,255,255,0.08); -fx-background-radius: 10; -fx-border-color: rgba(255,255,255,0.2); -fx-border-width: 1; -fx-border-radius: 10;">
+                <padding>
+                    <Insets left="10" right="10" bottom="10" top="10"/>
+                </padding>
+
+                <Label text="Verse of the Moment" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: white;" />
+                <Label fx:id="verseTextLabel" wrapText="true" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label fx:id="verseReferenceLabel" style="-fx-text-fill: #cccccc; -fx-font-size: 12px;" />
+            </VBox>
+
+            <VBox   spacing="15"
+                    alignment="CENTER"
+                    maxHeight="455"
+                    style="-fx-background-color: rgba(255,255,255,0.08); -fx-background-radius: 10; -fx-border-color: rgba(255,255,255,0.2); -fx-border-width: 1; -fx-border-radius: 10;">
+                <padding>
+                    <Insets left="10" right="10" bottom="10" top="10"/>
+                </padding>
+
+                <!-- Title and subtitle -->
+                <Label text="Welcome to Bible Quiz"
+                       wrapText="true"
+                       style="-fx-font-size: 32px; -fx-font-family: Poppins; -fx-font-weight: bold; -fx-text-fill: #ffffff;"/>
+                <Label text="Test your biblical knowledge, earn XP, and rise through the ranks!"
+                       wrapText="true"
+                       style="-fx-font-size: 14px; -fx-font-family: Poppins; -fx-text-fill: #ffffff;" />
+
+                <!-- Gamified boxes -->
+                <GridPane fx:id="gridSection"
+                          hgap="20" vgap="10"
+                          alignment="CENTER"
+                          style="-fx-padding: 20;">
+                    <StackPane fx:id="box1" style="-fx-background-color: #708090; -fx-padding: 15; -fx-background-radius: 10;">
+                        <Text text="🔥 Limited Lives" style="-fx-fill: #ffffff; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                    </StackPane>
+
+                    <StackPane fx:id="box2" style="-fx-background-color: #708090; -fx-padding: 15; -fx-background-radius: 10;"
+                               GridPane.columnIndex="1">
+                        <Text text="⏱ Beat the Clock" style="-fx-fill: #ffffff; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                    </StackPane>
+
+                    <StackPane fx:id="box3" style="-fx-background-color: #708090; -fx-padding: 15; -fx-background-radius: 10;"
+                               GridPane.columnIndex="2">
+                        <Text text="🏆 Rank Higher" style="-fx-fill: #ffffff; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                    </StackPane>
+                </GridPane>
+
+                <!-- Buttons -->
+                <HBox spacing="20" alignment="BOTTOM_CENTER">
+                    <Button fx:id="playButton"
+                            text="Start Quiz"
+                            onAction="#handlePlay"
+                            style="-fx-background-color: #00ffff; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 10; -fx-padding: 10 20;"/>
+                    <Button fx:id="quitButton"
+                            text="Exit"
+                            onAction="#handleQuit"
+                            style="-fx-background-color: #696969; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 10; -fx-padding: 10 20;"/>
+                </HBox>
+
+            </VBox>
+
+            <StackPane fx:id="carouselPane"
+                       alignment="CENTER_RIGHT"
+                       prefWidth="420" prefHeight="455"
+                       maxWidth="420" maxHeight="455"
+                       style="-fx-background-color: rgba(255,255,255,0.08); -fx-background-radius: 10; -fx-border-color: rgba(255,255,255,0.2); -fx-border-width: 1; -fx-border-radius: 10;">
+                <ImageView fx:id="carouselImageView" fitHeight="300" fitWidth="300" preserveRatio="true">
+                    <clip>
+                        <Rectangle width="400" height="430" arcWidth="20" arcHeight="20"/>
+                    </clip>
+                </ImageView>
+            </StackPane>
+
+        </HBox>
+    </VBox>
+    <StackPane fx:id="popupPane" pickOnBounds="false" />
+</StackPane>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+
+<HBox fx:id="topBar" xmlns:fx="http://javafx.com/fxml" fx:controller="com.biblequiz.logicController.TopBarController"
+      spacing="20" alignment="CENTER_LEFT"
+      style="-fx-background-color: rgba(255,255,255,0.08);
+      -fx-background-radius: 100;
+      -fx-border-color: rgba(255,255,255,0.2);
+      -fx-border-width: 1; -fx-border-radius: 100;">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <!-- XP Circle -->
+    <StackPane fx:id="xpContainer" prefWidth="80" prefHeight="80">
+        <Circle fx:id="xpBackgroundCircle" radius="35" stroke="#555" strokeWidth="8" fill="black"/>
+        <Circle fx:id="xpProgressCircle" radius="35" stroke="#00ffff" strokeWidth="8"
+                fill="transparent" strokeLineCap="round" strokeDashOffset="0"/>
+        <VBox alignment="CENTER">
+            <Label text="XP" style="-fx-font-weight: bold; -fx-text-fill: white;"/>
+            <Label fx:id="xpPercentageLabel" text="0%" style="-fx-font-size: 12px; -fx-text-fill: white;"/>
+        </VBox>
+    </StackPane>
+
+    <!-- Level and Title -->
+    <VBox alignment="CENTER_LEFT">
+        <Label fx:id="levelLabel" text="Level 1" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+        <Label fx:id="levelTitleLabel" text="Apprentice" style="-fx-font-size: 12px; -fx-text-fill: white;"/>
+    </VBox>
+
+    <!-- Spacer -->
+    <Region fx:id="spacer" HBox.hgrow="ALWAYS"/>
+
+    <!-- Heart Count -->
+    <HBox alignment="CENTER" spacing="5">
+        <ImageView fx:id="heartImage" fitHeight="28" fitWidth="28"/>
+        <Label fx:id="heartCountLabel" text="5" style="-fx-font-size: 16px; -fx-text-fill: red;"/>
+    </HBox>
+
+    <!-- Profile Icon -->
+    <ImageView fx:id="profileIcon" fitHeight="36" fitWidth="36"/>
+</HBox>
